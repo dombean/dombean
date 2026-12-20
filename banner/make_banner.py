@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.11"
-# dependencies = ["pillow"]
+# dependencies = ["pillow", "numpy"]
 # ///
 """Draw the GitHub profile banner at any resolution.
 
@@ -139,7 +139,9 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("destination", type=Path, help="Where to write the PNG")
     parser.add_argument("--font", type=Path, required=True, help="Red Hat Display .ttf")
     parser.add_argument("--title", default="Dominic Bean", help="First line of text")
-    parser.add_argument("--subtitle", default="Data Engineer", help="Second line")
+    parser.add_argument(
+        "--subtitle", default="Senior Data Engineer", help="Second line"
+    )
     parser.add_argument(
         "--scale", type=float, default=3, help="Size relative to 958x209 (default 3)"
     )

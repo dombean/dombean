@@ -15,13 +15,13 @@ curl -sSfL -o /tmp/RedHatDisplay.ttf "https://raw.githubusercontent.com/google/f
 Then, from the repo root (`uv` reads the dependencies from the script header):
 
 ```bash
-uv run banner/make_banner.py profile.png --font /tmp/RedHatDisplay.ttf --subtitle "Data Engineer"
+uv run banner/make_banner.py profile.png --font /tmp/RedHatDisplay.ttf --subtitle "Senior Data Engineer"
 ```
 
 | Option | Default | What it does |
 | --- | --- | --- |
 | `--title` | `Dominic Bean` | First line |
-| `--subtitle` | `Data Engineer` | Second line |
+| `--subtitle` | `Senior Data Engineer` | Second line |
 | `--scale` | `3` | Size relative to the 958x209 original |
 | `--supersample` | `4` | Anti-aliasing: everything is drawn this much bigger, then averaged down |
 
@@ -57,3 +57,4 @@ uv run banner/extract_pattern.py /tmp/original.png banner/pattern.json --font /t
 | 2022-09-27 | Banner added ("Dominic Bean" / "Data Scientist"), 958x209 |
 | 2026-11-06 | Subtitle changed to "Data Engineer" by editing the pixels |
 | 2026-11-06 | Redrawn from recovered geometry at 3x (2874x627) to fix the blur |
+| 2026-12-20 | Subtitle changed to "Senior Data Engineer", redrawn with `make_banner.py` |
