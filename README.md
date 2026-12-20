@@ -2,7 +2,7 @@
 
 ### Hi, I'm Dom 👋
 
-I'm a Data Engineer in Manchester. At Betfred I'm helping move a legacy SQL Server
+I'm a Senior Data Engineer in Manchester. At Betfred I'm helping move a legacy SQL Server
 warehouse onto an AWS lakehouse: PySpark on Glue, Apache Iceberg, Redshift and change data
 capture.
 
